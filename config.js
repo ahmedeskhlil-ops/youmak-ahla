@@ -6,8 +6,9 @@ self.YH_CONFIG = {
   storageBucket: "yawmak-ahla.firebasestorage.app",
   messagingSenderId: "721112268732",
   appId: "1:721112268732:web:bcd5c27c246a1d3fd2f5b9",
-  /* مفتاح الإشعارات (اختياري لاحقًا): Project settings → Cloud Messaging → Web Push certificates */
-  vapidKey: "YOUR_VAPID_PUBLIC_KEY",
+  /* إشعارات الخادم المجانية: Cloudflare Worker + Web Push (المفتاح العام آمن للنشر) */
+  pushWorkerUrl: "https://youmak-ahla-push.youmak-ahla.workers.dev",
+  pushVapidPublicKey: "BMZx9-v3wk_NyBFXfutCd-6RRQcHUOF_mGssWVV4742vDmjlo6Ki3RIzHo2QAOwCsxLzxNbyhBoalkianVRcy-g",
   /* بريد المدير الوحيد. لازم يطابق firestore.rules */
   adminEmail: "ahmed.eskhlil@gmail.com"
 };
