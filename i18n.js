@@ -1,5 +1,189 @@
-/* English translation dictionary for Yawmak Helw (Arabic -> English). Generated. */
+/* English translation dictionary for يومك أحلى (Arabic -> English). Generated. */
 export const EN=[
+[
+"تمرينك في بيتك • 4 أيام",
+"Home training • 4 days"
+],
+[
+"اليوم صيام",
+"Fasting today"
+],
+[
+"تفعيل الصيام",
+"Enable fasting"
+],
+[
+"إلغاء الصيام",
+"Cancel fasting"
+],
+[
+"صيام رمضان مفعّل تلقائيًا",
+"Ramadan fasting is on automatically"
+],
+[
+"الجدول والوجبات والماء على نظام رمضان، والتمرين بعد التراويح.",
+"Schedule, meals and water follow Ramadan, with training after Taraweeh."
+],
+[
+"نظام اليوم متظبط على السحور والإفطار، والماء والمكملات بين الإفطار والسحور، والتمرين بعد العشاء.",
+"Today follows suhoor and iftar, with water and supplements between iftar and suhoor, and training after Isha."
+],
+[
+"فعّله لو صايم النهاردة أو أي يوم تختاره، وهيتغير نظام اليوم كله والتمرين يبقى بعد العشاء.",
+"Enable it for any fasting day; the whole day changes and training moves after Isha."
+],
+[
+"الأسبوع اللي قبله",
+"Previous week"
+],
+[
+"الأسبوع اللي بعده",
+"Next week"
+],
+[
+"الأسبوع الحالي",
+"Current week"
+],
+[
+"فاتك تسجيل يوم؟",
+"Missed logging a day?"
+],
+[
+"تسجيل اليوم",
+"Log this day"
+],
+[
+"إخفاء",
+"Hide"
+],
+[
+"لسه تقدر تسجّل أو تكمّل الأيام اللي فاتت، حتى لو الأسبوع خلص، وهتتحسب في أسبوعها الصحيح.",
+"You can still log or complete past days, even after the week ends; they count in their correct week."
+],
+[
+"لسه ما اتسجلش",
+"not logged yet"
+],
+[
+"تسجيل / تعديل",
+"Log / edit"
+],
+[
+"لسه ما جاش",
+"not yet"
+],
+[
+"يوم سابق — تقدر تسجّل وتعدّل",
+"past day — you can log and edit"
+],
+[
+"يوم قادم — معاينة وتفعيل الصيام فقط",
+"upcoming day — preview and fasting only"
+],
+[
+"التزام الأسبوع",
+"Week adherence"
+],
+[
+"متوسط",
+"average"
+],
+[
+"من الأيام اللي عدّت، والأيام الجاية مش محسوبة",
+"of elapsed days; future days are excluded"
+],
+[
+"أؤكد أن عمري 25 سنة فأكثر",
+"I confirm I am 25 or older"
+],
+[
+"أوافق على سياسة الخصوصية وشروط الاستخدام",
+"I agree to the privacy policy and terms"
+],
+[
+"كلمة المرور (8 أحرف على الأقل)",
+"Password (at least 8 characters)"
+],
+[
+"معاينة قبل الإرسال",
+"Preview before sending"
+],
+[
+"معاينة الرسالة",
+"Message preview"
+],
+[
+"تأكيد الإرسال للجميع",
+"Confirm sending to everyone"
+],
+[
+"إلغاء",
+"Cancel"
+],
+[
+"جاري تحميل يومك وبياناتك...",
+"Loading your day and data..."
+],
+[
+"ده حسابك كمدير، ومش متاح إيقافه أو حذفه من هنا حمايةً لحسابك.",
+"This is your admin account; it cannot be suspended or deleted here, for your protection."
+],
+[
+"الحسبة: احتياجك اليومي التقريبي للحفاظ على الوزن =",
+"Calculation: your estimated daily maintenance need ="
+],
+[
+"راحة وحركة يومية",
+"rest and daily movement"
+],
+[
+"تمرين ونشاط",
+"training and activity"
+],
+[
+"نطرح اللي أكلته",
+"minus what you ate"
+],
+[
+"يطلع",
+"gives"
+],
+[
+"المطلوب ثبات (عجز أو زيادة في حدود 200)",
+"target is maintenance (within 200 kcal)"
+],
+[
+"في يوم الصيام: التمرين بعد العشاء",
+"On a fasting day: training is after Isha"
+],
+[
+"ورد قرآني يومي (ولو صفحة) مع ذكر ودعاء في يوم صيامك",
+"Daily Qur'an reading (even one page), with dhikr and dua on your fasting day"
+],
+[
+"دعاء قبل الإفطار (وقت إجابة): ادعُ لنفسك وأهلك بخير الدنيا والآخرة",
+"Dua before iftar: pray for yourself and your family"
+],
+[
+"ذكر وهدوء بعد العشاء، واستعد للتمرين",
+"Dhikr and calm after Isha, then get ready to train"
+],
+[
+"شاي أخضر (مرة بعد العشاء)",
+"Green tea (once after Isha)"
+],
+[
+"يوم صيام",
+"Fasting day"
+],
+[
+"قادم",
+"Upcoming"
+],
+[
+"لسه ما بدأش",
+"not started yet"
+],
 [
 "🧪 الكرياتين مونوهيدرات: سكوب واحد صغير يوميًا (3–5 جم) بيدعم قوة العضلات والأداء، وبيفيد خصوصًا بعد الأربعين. 🥛 واي بروتين: سكوب واحد يوميًا (حوالي 25–30 جم بروتين) بيساعد على بناء العضلات والحفاظ عليها. اشرب مية كفاية، واستشر طبيبك خصوصًا لو عندك مشاكل في الكلى.",
 "🧪 Creatine monohydrate: one small scoop daily (3–5 g) supports muscle strength and performance, and helps especially after forty. 🥛 Whey protein: one scoop daily (about 25–30 g of protein) helps build and preserve muscle. Drink enough water, and consult your doctor especially if you have kidney problems."
@@ -301,7 +485,7 @@ export const EN=[
 "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى — O Allah, I ask You for guidance, piety, chastity and self-sufficiency. (Muslim)"
 ],
 [
-"placeholder=\"كلمة المرور (6 أحرف على الأقل)\"><button class=\"tb big2\" data-a=\"",
+"placeholder=\"كلمة المرور (8 أحرف على الأقل)\"><button class=\"tb big2\" data-a=\"",
 "Password (at least 6 characters)"
 ],
 [
@@ -429,8 +613,8 @@ export const EN=[
 "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ — My Lord, indeed I am, for whatever good You would send down to me, in need. (Al-Qasas: 24)"
 ],
 [
-"أهلًا بيك في يومك حلو 🌿 ابدأ رحلتك خطوة بخطوة، وربنا يبارك في صحتك.",
-"Welcome to Yawmak Helw 🌿 Start your journey step by step, and may God bless your health."
+"أهلًا بيك في يومك أحلى 🌿 ابدأ رحلتك خطوة بخطوة، وربنا يبارك في صحتك.",
+"Welcome to يومك أحلى 🌿 Start your journey step by step, and may God bless your health."
 ],
 [
 "اشرب مية، اتحرك، وصلّ في وقتها. ثلاث حاجات بسيطة بتفرق في يومك كله.",
@@ -969,7 +1153,7 @@ export const EN=[
 "Flat dumbbell press (or push-ups)"
 ],
 [
-"كلمة المرور ضعيفة (6 أحرف على الأقل).",
+"كلمة المرور ضعيفة (للحساب الجديد 8 أحرف على الأقل).",
 "Weak password (at least 6 characters)."
 ],
 [
@@ -1057,8 +1241,8 @@ export const EN=[
 "A short nap (20–30 minutes) if you need it"
 ],
 [
-"📲 طريقة تثبيت يومك حلو على الموبايل",
-"📲 How to install Yawmak Helw on your phone"
+"📲 طريقة تثبيت يومك أحلى على الموبايل",
+"📲 How to install يومك أحلى on your phone"
 ],
 [
 "امسك دمبل على صدرك ورجليك بعرض كتفك",
@@ -1629,8 +1813,8 @@ export const EN=[
 "Upper B — Upper body"
 ],
 [
-"أهلًا بك في يومك حلو 🌿",
-"Welcome to Yawmak Helw 🌿"
+"أهلًا بك في يومك أحلى 🌿",
+"Welcome to يومك أحلى 🌿"
 ],
 [
 "إيدك أعرض من كتفك شوية",
@@ -2053,8 +2237,8 @@ export const EN=[
 "Forgot password"
 ],
 [
-"— إدارة يومك حلو",
-"— The Yawmak Helw team"
+"— إدارة يومك أحلى",
+"— The يومك أحلى team"
 ],
 [
 "• متوسط الالتزام",
@@ -2069,8 +2253,8 @@ export const EN=[
 "🏆 User of the week"
 ],
 [
-"💬 مجتمع يومك حلو",
-"💬 Yawmak Helw community"
+"💬 مجتمع يومك أحلى",
+"💬 يومك أحلى community"
 ],
 [
 "📅 متوسط الأسبوع:",
@@ -2613,8 +2797,8 @@ export const EN=[
 "Medium portion"
 ],
 [
-"يومك حلو ☀️",
-"Yawmak Helw ☀️"
+"يومك أحلى ☀️",
+"يومك أحلى ☀️"
 ],
 [
 "🆘 المتعثرون",
@@ -2969,8 +3153,8 @@ export const EN=[
 "A day earlier"
 ],
 [
-"يومك حلو",
-"Yawmak Helw"
+"يومك أحلى",
+"يومك أحلى"
 ],
 [
 "📊 الملخص",
