@@ -1,6 +1,26 @@
 /* English translation dictionary for يومك أحلى (Arabic -> English). Generated. */
 export const EN=[
 [
+"🕌 صوت الأذان القصير عند دخول الصلاة",
+"🕌 Short adhan sound at prayer time"
+],
+[
+"عند دخول وقت الصلاة هيقول التطبيق: «حي على الصلاة، حي على الصلاة» بس. الصوت مرتبط بتذكير الصلاة، ومش هيتكرر لنفس الصلاة في اليوم، ومش هيشتغل لو سجلتها. على الآيفون افتح التطبيق المثبّت واضغط أي زرار أو جرّب الصوت مرة عشان النظام يسمح بالتشغيل التلقائي.",
+"At prayer time the app plays only “Hayya ala as-salah, hayya ala as-salah.” It is linked to prayer reminders, plays once per prayer each day, and is skipped if you already logged that prayer. On iPhone, open the installed app and tap any button or test the sound once so the system allows automatic playback."
+],
+[
+"🔊 تجربة صوت الأذان",
+"🔊 Test adhan sound"
+],
+[
+"🔊 حي على الصلاة، حي على الصلاة",
+"🔊 Hayya ala as-salah, hayya ala as-salah"
+],
+[
+"تعذر تشغيل الصوت، جرّب تاني بعد الضغط على الشاشة",
+"Could not play the sound; tap the screen and try again"
+],
+[
 "تمرينك في بيتك • 4 أيام",
 "Home training • 4 days"
 ],
