@@ -1,7 +1,7 @@
 /* يومك أحلى — Service Worker: كاش + إشعارات الخلفية (FCM) */
 importScripts("config.js");
 importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js","https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js");
-const C = "youmak-ahla-v15";
+const C = "youmak-ahla-v16";
 const ASSETS = ["./", "index.html", "style.css", "config.js", "app.js", "data.js", "platform.js", "i18n.js", "privacy.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "hayya-ala-salah.mp3"];
 try {
   if (self.YH_CONFIG && String(self.YH_CONFIG.apiKey).indexOf("YOUR_") < 0) {
