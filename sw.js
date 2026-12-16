@@ -1,5 +1,5 @@
 /* يومك أحلى — Service Worker: كاش + Web Push من الخادم */
-const C = "youmak-ahla-v17";
+const C = "youmak-ahla-v18";
 const ASSETS = ["./", "index.html", "style.css", "config.js", "app.js", "data.js", "platform.js", "i18n.js", "privacy.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "hayya-ala-salah.mp3"];
 self.addEventListener("push", e => {
   let d = {};

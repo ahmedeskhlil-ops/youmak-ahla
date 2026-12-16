@@ -70,14 +70,33 @@ async function pushRequest(method,body){
   if(!r.ok)throw new Error("push server "+r.status);
   return r.json().catch(()=>({ok:true}));
 }
+function sameKey(a,b){
+  if(!a||!b||a.length!==b.length)return false;
+  for(let i=0;i<a.length;i++)if(a[i]!==b[i])return false;
+  return true;
+}
+async function ensurePushSubscription(){
+  if(!C.pushVapidPublicKey)throw new Error("push key unavailable");
+  const reg=await navigator.serviceWorker.ready;
+  const desired=b64ToBytes(C.pushVapidPublicKey);
+  let sub=await reg.pushManager.getSubscription();
+  if(sub){
+    const current=sub.options&&sub.options.applicationServerKey?new Uint8Array(sub.options.applicationServerKey):null;
+    if(!sameKey(current,desired)){
+      await pushRequest("DELETE",{endpoint:sub.endpoint}).catch(nop);
+      await sub.unsubscribe().catch(nop);
+      sub=null;
+    }
+  }
+  if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:desired});
+  return sub;
+}
 export async function enablePush(uid,payload){
   try{
     if(!("Notification" in window)||!("serviceWorker" in navigator)||!("PushManager" in window))return{ok:false,msg:"المتصفح ده مش بيدعم الإشعارات. على الآيفون لازم تثبّت التطبيق على الشاشة الرئيسية الأول (iOS 16.4+)."};
     const perm=await Notification.requestPermission();
     if(perm!=="granted")return{ok:false,msg:"الإذن اترفض. فعّله من إعدادات المتصفح."};
-    const reg=await navigator.serviceWorker.ready;
-    let sub=await reg.pushManager.getSubscription();
-    if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64ToBytes(C.pushVapidPublicKey)});
+    const sub=await ensurePushSubscription();
     await pushRequest("POST",{subscription:sub.toJSON(),city:payload.city,prefs:payload.prefs,recorded:payload.recorded||{}});
     await setDoc(doc(db,"fcmTokens",uid),clean(payload),{merge:true}).catch(nop);
     return{ok:true,push:true,msg:"اتفعلت إشعارات الخادم على الجهاز ده ✅"};
@@ -86,10 +105,11 @@ export async function enablePush(uid,payload){
 export async function savePush(uid,payload){
   setDoc(doc(db,"fcmTokens",uid),clean(payload),{merge:true}).catch(nop);
   try{
-    if(!("serviceWorker" in navigator)||!("PushManager" in window)||Notification.permission!=="granted")return;
-    const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();
-    if(sub)await pushRequest("POST",{subscription:sub.toJSON(),city:payload.city,prefs:payload.prefs,recorded:payload.recorded||{}});
-  }catch(e){}
+    if(!("Notification" in window)||!("serviceWorker" in navigator)||!("PushManager" in window)||Notification.permission!=="granted")return false;
+    const sub=await ensurePushSubscription();
+    await pushRequest("POST",{subscription:sub.toJSON(),city:payload.city,prefs:payload.prefs,recorded:payload.recorded||{}});
+    return true;
+  }catch(e){return false}
 }
 export async function removePush(){
   try{
