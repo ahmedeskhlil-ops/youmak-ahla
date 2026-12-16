@@ -357,3 +357,10 @@ nav#nav{box-shadow:0 8px 24px rgba(10,37,64,.12)}
 /* تباين الوضع الداكن مع البرتقالي */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button.on,:root:not([data-theme="light"]) .tb.on,:root:not([data-theme="light"]) .subnav button.on{background:#ffb020;color:#07182e;border-color:#ffb020}:root:not([data-theme="light"]) .st.g.on{background:#ffb020;color:#07182e}}
 :root[data-theme="dark"] .seg button.on,:root[data-theme="dark"] .tb.on,:root[data-theme="dark"] .subnav button.on{background:#ffb020;color:#07182e;border-color:#ffb020}:root[data-theme="dark"] .st.g.on{background:#ffb020;color:#07182e}
+
+/* تخفيف صفحة اليوم ومشغّل تمرين بسيط */
+.tip.compact{padding:9px 13px;margin-bottom:10px}.tip.compact b{font-size:.95rem}.tip.compact p{margin-top:2px;line-height:1.55}
+.player.simple .plbtns.main .tb{flex:1 1 150px}.player.simple .donebtn{background:linear-gradient(135deg,#1450a0,#f97316);color:#fff;border:0}
+.plresult{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0}.plresult.final{border-color:#f97316;box-shadow:0 8px 24px rgba(249,115,22,.18)}
+.plstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;text-align:center}.plstats div{background:color-mix(in srgb,#dbeafe 55%,var(--card));border-radius:14px;padding:9px 4px}.plstats b{display:block;font-size:1.05rem}.plstats small{color:var(--mute)}
+@media(max-width:520px){.plstats{grid-template-columns:repeat(2,1fr)}.player.simple{padding:13px}.plclock{min-width:92px}}
