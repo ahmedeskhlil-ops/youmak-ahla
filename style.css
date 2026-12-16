@@ -377,3 +377,12 @@ nav#nav{box-shadow:0 8px 24px rgba(10,37,64,.12)}
 .app-update button:active{transform:scale(.98)}.app-update button:disabled{opacity:.65;cursor:wait}
 @media(prefers-color-scheme:dark){.app-update{background:linear-gradient(135deg,#17365d,#102a44);color:#ffedd5}.app-update small{color:#fdba74}}
 @media(max-width:520px){.app-update{align-items:stretch;flex-direction:column}.app-update button{width:100%}}
+.player.compact{padding:10px 12px;margin:10px 0;border-radius:16px}
+.plbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;font-size:.95rem}
+.pltime b{font-size:1.25rem;direction:ltr;display:inline-block}
+.plcur{font-weight:800}
+.plres{color:var(--mute);font-weight:700}
+.plbtns.compactbtns{margin:8px 0 0;gap:6px}
+.plbtns.compactbtns .tb{flex:1 1 auto;padding:7px 10px}
+.player.compact .donebtn{background:linear-gradient(135deg,#1450a0,#f97316);color:#fff;border:0}
+@media(max-width:520px){.player.compact{padding:9px 10px}.plbar{font-size:.88rem;gap:4px 10px}.pltime b{font-size:1.1rem}}
