@@ -364,3 +364,8 @@ nav#nav{box-shadow:0 8px 24px rgba(10,37,64,.12)}
 .plresult{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0}.plresult.final{border-color:#f97316;box-shadow:0 8px 24px rgba(249,115,22,.18)}
 .plstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;text-align:center}.plstats div{background:color-mix(in srgb,#dbeafe 55%,var(--card));border-radius:14px;padding:9px 4px}.plstats b{display:block;font-size:1.05rem}.plstats small{color:var(--mute)}
 @media(max-width:520px){.plstats{grid-template-columns:repeat(2,1fr)}.player.simple{padding:13px}.plclock{min-width:92px}}
+
+.markx{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#dc2626;color:#fff;font-size:15px;font-weight:800;flex:none}
+.markok{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#16a34a;color:#fff;font-size:15px;font-weight:800;flex:none}
+.recipes .reccard details{margin:6px 0}.recipes .reccard summary{cursor:pointer;color:var(--mute);font-size:.9rem}
+@media(max-width:480px){#tabs button{font-size:.66rem}#tabs button span{font-size:1.15rem}}
