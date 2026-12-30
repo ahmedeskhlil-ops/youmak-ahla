@@ -9,6 +9,8 @@ self.YH_CONFIG = {
   /* إشعارات الخادم المجانية: Cloudflare Worker + Web Push (المفتاح العام آمن للنشر) */
   pushWorkerUrl: "https://youmak-ahla-push.youmak-ahla.workers.dev",
   pushVapidPublicKey: "BMZx9-v3wk_NyBFXfutCd-6RRQcHUOF_mGssWVV4742vDmjlo6Ki3RIzHo2QAOwCsxLzxNbyhBoalkianVRcy-g",
-  /* بريد المدير الوحيد. لازم يطابق firestore.rules */
-  adminEmail: "ahmed.eskhlil@gmail.com"
+  /* بريد المدير الأساسي. لازم يطابق firestore.rules */
+  adminEmail: "ahmed.eskhlil@gmail.com",
+  /* بريدا المديرين. لازم يطابقا firestore.rules */
+  adminEmails: ["ahmed.eskhlil@gmail.com", "dwam.tech.it@gmail.com"]
 };

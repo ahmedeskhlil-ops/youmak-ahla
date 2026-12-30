@@ -5,7 +5,7 @@ import{initializeFirestore,persistentLocalCache,persistentMultipleTabManager,get
 
 const C=window.YH_CONFIG||{};
 export const ok=!!C.apiKey&&String(C.apiKey).indexOf("YOUR_")<0;
-const ADMIN=String(C.adminEmail||"ahmed.eskhlil@gmail.com").toLowerCase();
+const ADMINS=(Array.isArray(C.adminEmails)&&C.adminEmails.length?C.adminEmails:[C.adminEmail||"ahmed.eskhlil@gmail.com"]).map(function(e){return String(e).toLowerCase()});
 let app,auth,db;
 if(ok){
   app=initializeApp(C.firebase||C);
@@ -17,7 +17,7 @@ const clean=o=>JSON.parse(JSON.stringify(o));
 const nop=()=>{};
 
 /* ---------- المصادقة ---------- */
-export const isAdmin=u=>!!(u&&u.email&&u.emailVerified&&u.email.toLowerCase()===ADMIN);
+export const isAdmin=u=>!!(u&&u.email&&u.emailVerified&&ADMINS.indexOf(u.email.toLowerCase())>=0);
 export const onAuth=cb=>onAuthStateChanged(auth,async u=>{if(u&&!u.emailVerified){try{await u.reload()}catch(e){}}cb(auth.currentUser)});
 export const signInEmail=(e,p)=>signInWithEmailAndPassword(auth,e,p);
 export async function register(email,pw,name){
